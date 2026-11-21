@@ -15,7 +15,7 @@
 
 <img src="assets/cover.jpg" width="760" alt="Autonomous Cave Exploration"/>
 
-**Sebastian M · Piyaporn P · Bob G**<br/>
+**Sebastian M · Bob G * Piyaporn P** <br/>
 Principles of AI (16:198:530:01) · Instructor: Bernhard Firner · Rutgers University · Fall 2026
 
 <br/>
