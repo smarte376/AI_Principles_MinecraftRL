@@ -36,7 +36,8 @@ Principles of AI (16:198:530:01) · Instructor: Bernhard Firner · Rutgers Unive
 <!-- 2) Put a 5–10 s clip of the agent at assets/agent_demo.gif and uncomment the line. -->
 <!-- ![Agent exploring a cave](assets/agent_demo.gif) -->
 
-[![Watch the progress video](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+<!--https://youtube.com/shorts/wRc9AaIcsj0?feature=share -->
+[![Watch the progress video](https://img.youtube.com/vi/wRc9AaIcsj0/maxresdefault.jpg)](https://www.youtube.com/watch?wRc9AaIcsj0)
 
 *Click to watch the 7-minute progress update*
 
@@ -50,6 +51,48 @@ Principles of AI (16:198:530:01) · Instructor: Bernhard Firner · Rutgers Unive
 </div>
 
 ---
+
+
+
+
+<div align="center">
+<table>
+<tr>
+<th align="center">🔹 Version 3</th>
+<th align="center">🔸 Version 6</th>
+</tr>
+<tr>
+<td align="center">
+<a href="https://youtube.com/shorts/wRc9AaIcsj0">
+<img src="https://img.youtube.com/vi/wRc9AaIcsj0/hqdefault.jpg" width="340" alt="Agent V3 demo video"/>
+</a>
+<br/>
+<a href="https://youtube.com/shorts/wRc9AaIcsj0"><b>▶️ Watch V3</b></a>
+</td>
+<td align="center">
+<a href="https://youtube.com/shorts/fiq2Kh5G8qU">
+<img src="https://img.youtube.com/vi/fiq2Kh5G8qU/hqdefault.jpg" width="340" alt="Agent V6 demo video"/>
+</a>
+<br/>
+<a href="https://youtube.com/shorts/fiq2Kh5G8qU"><b>▶️ Watch V6</b></a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+**Setup:** _[e.g., PPO baseline, X steps]_<br/>
+**What we see:** _[e.g., moves forward but gets stuck at walls]_
+ 
+</td>
+<td valign="top">
+**Setup:** _[e.g., PPO + RND, tuned reward, X steps]_<br/>
+**What we see:** _[e.g., explores side tunnels, reaches greater depth]_
+ 
+</td>
+</tr>
+</table>
+*Click a thumbnail to watch on YouTube Shorts.*
+ 
+</div>
 
 <a id="status"></a>
 ## 📍 Where We Are Now
