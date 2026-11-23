@@ -119,7 +119,7 @@ Principles of AI (16:198:530:01) · Instructor: Bernhard Firner · Rutgers Unive
 | ② | Craftium built headless in Colab (Xvfb), with a saved build on Drive that restores in about 1 minute | ✅ |
 | ② | Custom random-cave environment (`envs/random_speleo`): dim caves with floor torches | ✅ |
 | ③ | **Speleo-v0 solved:** RecurrentPPO v6, **83% / 93%** success on 30 caves it never trained on | ✅ |
-| ④ | ProcDungeons-v0: agent navigates rooms, fights monsters, sometimes collects the diamond (v10–v12) | 🔄 |
+| ④ | ProcDungeons-v0: agent navigates rooms, fights monsters, sometimes collects the diamond (v10–v12) | ✅  |
 | ④ | ProcDungeons v13: keep v11's exploration and v12's diamond-collection rate | ⬜ Next |
 | ⑤ | Curiosity reward (RND / NGU) as a pure-pixel replacement for coordinate-based shaping | ⬜ Optional |
 | ⑥ | Final demo video + report | ⬜ |
