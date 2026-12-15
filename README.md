@@ -502,7 +502,7 @@ drive.mount('/content/drive')
 
 | Sebastian M |  Bob G | Piyaporn P |
 |:--:|:--:|:--:|
-| Lead and run ProcDungeons a new version | Colab setup + PPO/NGU notebook · README & progress video | RecurrentPPO pipeline · Speleo v1–v6 · ProcDungeons v1–v12 |
+| Lead and run ProcDungeons a new version | Colab setup + PPO/NGU notebook · ProcDungeons v1–v12|  Speleo v1–v6  · README & progress video  |
 
 <sub>Principles of AI · Rutgers University · Fall 2026</sub>
 
