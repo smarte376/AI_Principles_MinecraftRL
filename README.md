@@ -223,7 +223,7 @@ gantt
 | | Goal | Environment | Difficulty |
 |:--:|:--|:--|:--:|
 | 🔦 **Stage 1** | Explore a closed procedural cave and reach the **bottom as fast as possible** | `Craftium/Speleo-v0` | ✅ **Solved** (83–93% on caves it never trained on) |
-| 💎 **Stage 2** *(stretch)* | Survive a **monster dungeon** and find the goal (e.g., a diamond) | `Craftium/ProcDungeons-v0` | 🔄 **In progress**: first diamond wins (v10–v12) |
+| 💎 **Stage 2** *(stretch)* | Survive a **monster dungeon** and find the goal (e.g., a diamond) | `Craftium/ProcDungeons-v0` | ✅ **Solved**: first diamond wins (v10–v12) |
 
 **Input:** only `64 × 64 × 3` RGB pixels. The agent gets no map and no coordinates.
 
