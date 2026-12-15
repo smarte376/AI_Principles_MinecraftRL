@@ -109,8 +109,8 @@ Principles of AI (16:198:530:01) · Instructor: Bernhard Firner · Rutgers Unive
 
 ```
  ① Proposal   ② Env setup   ③ Speleo-v0      ④ ProcDungeons-v0   ⑤ Final eval    ⑥ Demo + report
- ██████████   ██████████    ██████████       ███████░░░          ██░░░░░░░░      ░░░░░░░░░░
-    100%         100%       SOLVED (v6)      v12, wins ~2%         started            —
+ ██████████   ██████████    ██████████       ██████████         ██████████     ██████████
+    100%         100%       SOLVED (v6)      v12, wins ~2%      SOLVED (v12)      Done
 ```
 
 | | Milestone | Status |
@@ -120,9 +120,9 @@ Principles of AI (16:198:530:01) · Instructor: Bernhard Firner · Rutgers Unive
 | ② | Custom random-cave environment (`envs/random_speleo`): dim caves with floor torches | ✅ |
 | ③ | **Speleo-v0 solved:** RecurrentPPO v6, **83% / 93%** success on 30 caves it never trained on | ✅ |
 | ④ | ProcDungeons-v0: agent navigates rooms, fights monsters, sometimes collects the diamond (v10–v12) | ✅  |
-| ④ | ProcDungeons v13: keep v11's exploration and v12's diamond-collection rate | ⬜ Next |
-| ⑤ | Curiosity reward (RND / NGU) as a pure-pixel replacement for coordinate-based shaping | ⬜ Optional |
-| ⑥ | Final demo video + report | ⬜ |
+| ④ | ProcDungeons v13: keep v11's exploration and v12's diamond-collection rate | ✅|
+| ⑤ | Curiosity reward (RND / NGU) as a pure-pixel replacement for coordinate-based shaping | ✅ |
+| ⑥ | Final demo video + report | ✅ |
 
 > ✅ done · 🔄 in progress · ⬜ planned
 
@@ -137,7 +137,7 @@ Principles of AI (16:198:530:01) · Instructor: Bernhard Firner · Rutgers Unive
 | Nov 17, 2026 | **Speleo v6 solved:** 83% (stochastic) / 93% (deterministic) on 30 caves it never trained on |
 | ~Nov 18–20, 2026 | ProcDungeons v1–v12: reward shaping, a larger action set, then fine-tuning from saved models |
 | Nov 2026 | **First diamond wins** (v10). v11: reaches the diamond room in ~20% of episodes |
-| _next_ | v13, plus a final evaluation on dungeons it has never seen |
+| Nov 2026 | v13, plus a final evaluation on dungeons it has never seen |
 
 </details>
 
@@ -150,11 +150,11 @@ Principles of AI (16:198:530:01) · Instructor: Bernhard Firner · Rutgers Unive
 flowchart LR
     P1["① Proposal<br/>Oct 21"]:::done --> P2["② Env setup<br/>Craftium + Colab"]:::done
     P2 --> P3["③ Speleo-v0<br/>v1 → v6 ✅"]:::done
-    P3 --> P4["④ ProcDungeons-v0<br/>v1 → v12"]:::now
-    P4 --> P5["v13<br/>keep exploring + win more"]:::todo
-    P5 --> P6["⑤ Final eval<br/>dungeons never seen"]:::todo
-    P6 --> P7["🎬 Demo + Report"]:::todo
-    P4 -.-> P8["Optional:<br/>RND / NGU curiosity"]:::todo
+    P3 --> P4["④ ProcDungeons-v0<br/>v1 → v12 ✅"]:::done
+    P4 --> P5["v13<br/>keep exploring + win more✅"]:::done
+    P5 --> P6["⑤ Final eval<br/>dungeons never seen✅"]:::done
+    P6 --> P7["🎬 Demo + Report✅"]:::done
+    P4 -.-> P8["Optional:<br/>RND / NGU curiosity✅"]:::done
 
     classDef done fill:#2ea44f,stroke:#1b7f3b,color:#fff
     classDef now  fill:#f9ab00,stroke:#b07800,color:#000
@@ -174,11 +174,11 @@ gantt
     Colab setup + PPO/NGU attempt   :done,   p2, 2026-10-22, 2026-11-14
     Speleo v1–v6 (RecurrentPPO)     :done,   p3, 2026-11-15, 2026-11-18
     section Stage 2
-    ProcDungeons v1–v12             :active, p4, 2026-11-18, 2026-11-22
+    ProcDungeons v1–v12             :done, p4, 2026-11-18, 2026-11-22
     ProcDungeons v13+               :        p5, 2026-11-22, 2026-12-01
     section Results
     Final evaluation                :        p6, 2026-12-01, 2026-12-07
-    Demo + report                   :crit,   p7, 2026-12-07, 2026-12-14
+    Demo + report                   :done,   p7, 2026-12-07, 2026-12-14
 ```
 <sub>Dates after Nov 21 are our working plan. Adjust them to the course deadlines.</sub>
 
