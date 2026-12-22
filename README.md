@@ -442,6 +442,10 @@ Before the three final approaches, we tried RecurrentPPO with hand-made reward s
 **Next steps:** re-test the pure PPO and dense-reward agents on the fixed game, and give v17.3 a larger map memory for 12+ room dungeons.
 
 ---
+## Infographic 
+
+<img src="assets/Autonomous_Voxel_Exploration_Infographic.png" width="720" alt="Autonomous_Voxel_Exploration_Infographic"/>
+---
 
 ## Quick Start (Colab, Speleo)
 
@@ -461,10 +465,7 @@ drive.mount('/content/drive')
 <sub>Training locally ran 8 caves in parallel. On Colab, try <code>--num-envs 4</code>. Stochastic evaluation (no <code>--deterministic</code>) gave the best results in our tests.</sub>
 
 ---
-## Infographic 
 
-<img src="assets/Autonomous_Voxel_Exploration_Infographic.png" width="640" alt="Autonomous_Voxel_Exploration_Infographic"/>
----
 
 <a id="refs"></a>
 ## 📚 References
