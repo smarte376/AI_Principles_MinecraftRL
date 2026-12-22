@@ -75,7 +75,7 @@ Principles of AI (16:198:530:01) · Instructor: Bernhard Firner · Rutgers Unive
 ---
 
 <a id="results"></a>
-## 🏆 Results at a Glance
+##  Results at a Glance
 
 > **Both tasks are solved, on maps the agents never saw during training.**
 
@@ -183,7 +183,7 @@ Explore a maze-like dungeon with monsters, find the diamond, and strike it (+10)
 ---
 
 <a id="speleo"></a>
-## 🔦 Speleo-v0 ✅
+##  Speleo-v0 
 
 ### How the agent learns
 
@@ -247,14 +247,14 @@ Craftium's default reward is the agent's negative height, so once below y = 0 it
 In Colab, 4 of the 9 deterministic failures happened because the agent **never left its starting position**; no stochastic episode did that.
 
 **What we learned**
-- ⏱️ **Action duration mattered most.** Holding each action for 4 ticks (v6) let the agent see the effect of its moves.
-- 🔑 **Exploration was a bottleneck.** With too little exploration (v4) the agent settled on one behavior; more entropy (v5) got it moving.
-- 💡 **Visual landmarks make the task much easier.** We report v3 as an accidental "bright landmarks" test, not as a result of the intended task.
+-  **Action duration mattered most.** Holding each action for 4 ticks (v6) let the agent see the effect of its moves.
+-  **Exploration was a bottleneck.** With too little exploration (v4) the agent settled on one behavior; more entropy (v5) got it moving.
+-  **Visual landmarks make the task much easier.** We report v3 as an accidental "bright landmarks" test, not as a result of the intended task.
 
 ---
 
 <a id="dungeon"></a>
-## 💎 ProcDungeons-v0 ✅
+## 💎 ProcDungeons-v0 
 
 **Benchmark:** the same **50 held-out maps** for every agent: 8 rooms (5 to 10 blocks wide), up to 3 sand monsters, **2,800 steps**. Striking the diamond gives **+10** and ends the episode.
 
@@ -343,7 +343,7 @@ During training, v17.3's failures were almost all timeouts where it **stood next
 
 ---
 
-## 🧠 What the Final Agent Learned
+## What the Final Agent Learned
 
 <div align="center">
 <img src="assets/fig13_critic_value.png" width="640" alt="Critic value estimates per checkpoint"/>
@@ -410,7 +410,7 @@ After the bug fixes, v17.3 wins almost every benchmark map, so we spread the roo
 It still wins **30–56%** of these much larger dungeons, although it never trained on more than 8 rooms. In timeouts it explored 520–600 cells but rarely came near the diamond: its wall sketch covers only the 13×13 area around it, so it re-searches places it has already been.
 
 <details>
-<summary><b>🧪 Early ProcDungeon experiments (v1–v12, shaped rewards)</b> (click to expand)</summary>
+<summary><b> Early ProcDungeon experiments (v1–v12, shaped rewards)</b> (click to expand)</summary>
 
 Before the three final approaches, we tried RecurrentPPO with hand-made reward shaping. Each fix exposed the next problem:
 
@@ -431,11 +431,11 @@ Before the three final approaches, we tried RecurrentPPO with hand-made reward s
 ---
 
 <a id="conclusion"></a>
-## ✅ Conclusion
+## Conclusion
 
-- 🔦 **Speleo:** a progress reward, more exploration, and longer-held actions took the agent from 0% to **83%** on unseen caves, above our 80% goal.
-- 💎 **ProcDungeon:** the final agent **v17.3 wins 96%** of the 50 held-out maps, with **no reward for getting closer to the diamond and no memory**, once two game bugs were fixed. Pure PPO reached 66% and the dense-reward agent 46%, both measured with the bugs present. Every agent beat our 30% goal.
-- 🧭 v17.3 still wins 30–56% of much larger dungeons (12–20 rooms) with no retraining.
+-  **Speleo:** a progress reward, more exploration, and longer-held actions took the agent from 0% to **83%** on unseen caves, above our 80% goal.
+-  **ProcDungeon:** the final agent **v17.3 wins 96%** of the 50 held-out maps, with **no reward for getting closer to the diamond and no memory**, once two game bugs were fixed. Pure PPO reached 66% and the dense-reward agent 46%, both measured with the bugs present. Every agent beat our 30% goal.
+-  v17.3 still wins 30–56% of much larger dungeons (12–20 rooms) with no retraining.
 
 **Lessons:** action timing mattered most for Speleo; checking the environment (recorded videos, punch logs) found bugs that were costing wins; a novelty bonus plus a local wall map beat distance shaping and memory.
 
@@ -443,7 +443,7 @@ Before the three final approaches, we tried RecurrentPPO with hand-made reward s
 
 ---
 
-## 🚀 Quick Start (Colab, Speleo)
+## Quick Start (Colab, Speleo)
 
 ```python
 # 1. Restore the saved Craftium build from Drive (about 1 minute)
@@ -463,7 +463,7 @@ drive.mount('/content/drive')
 ---
 ## Infographic 
 
-
+<img src="assets/Autonomous_Voxel_Exploration_Infographic.png" width="640" alt="Autonomous_Voxel_Exploration_Infographic"/>
 ---
 
 <a id="refs"></a>
