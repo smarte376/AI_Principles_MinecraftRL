@@ -461,6 +461,10 @@ drive.mount('/content/drive')
 <sub>Training locally ran 8 caves in parallel. On Colab, try <code>--num-envs 4</code>. Stochastic evaluation (no <code>--deterministic</code>) gave the best results in our tests.</sub>
 
 ---
+## Infographic 
+
+
+---
 
 <a id="refs"></a>
 ## 📚 References
@@ -481,7 +485,7 @@ drive.mount('/content/drive')
 
 | Sebastian M |  Bob G | Piyaporn P |
 |:--:|:--:|:--:|
-| Lead · run ProcDungeons a new version  · Colab setup + PPO/NGU notebook  |  Speleo v1–v6 · ProcDungeons v1–v12 | Speleo a new version · README & progress video |
+| Lead · run ProcDungeons a new version  · Colab setup  |  Speleo v1–v6 · ProcDungeons v1–v12 · PPO/NGU notebook | Speleo a new version · README & progress video |
 
 <sub>Principles of AI · Rutgers University · Fall 2026</sub>
 
