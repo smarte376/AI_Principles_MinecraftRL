@@ -89,7 +89,7 @@ Principles of AI (16:198:530:01) · Instructor: Bernhard Firner · Rutgers Unive
 <sub>* Measured before we fixed two game bugs (see <a href="#bugs">Bugs Found</a>); we expect both scores to rise on the fixed game.</sub>
 
 <div align="center">
-<img src="assets/final/fig17_benchmark.png" width="860" alt="Success rates and episode outcomes of all ProcDungeon agents on the 50-map benchmark"/>
+<img src="assets/fig17_benchmark.png" width="860" alt="Success rates and episode outcomes of all ProcDungeon agents on the 50-map benchmark"/>
 <br/><sub><b>Figure 17.</b> a) Success on the 50-map benchmark. b) How each episode ended (won / died / timed out). All v17.3 results use the stochastic policy.</sub>
 </div>
 
@@ -159,14 +159,14 @@ We trained reinforcement learning (RL) agents in **Craftium**, a research platfo
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="assets/final/fig01_speleo.jpg" width="300" alt="Craftium Speleo-v0"/>
+<img src="assets/fig01_speleo.jpg" width="300" alt="Craftium Speleo-v0"/>
 <br/><b>🔦 Speleo-v0</b><br/>
 Descend a dark, winding cave. Success = getting below y = −35 (the floor is at y = −45) within 2,500 steps.
 </td>
 <td width="50%" align="center">
-<img src="assets/final/fig02_procdungeon.jpg" width="300" alt="Craftium ProcDungeons-v0"/>
+<img src="assets/fig02_procdungeon.jpg" width="300" alt="Craftium ProcDungeons-v0"/>
 <br/><b>💎 ProcDungeons-v0</b><br/>
-Explore a maze-like dungeon with monsters, find the diamond and strike it (+10).
+Explore a maze-like dungeon with monsters, find the diamond, and strike it (+10).
 </td>
 </tr>
 </table>
@@ -176,8 +176,8 @@ Explore a maze-like dungeon with monsters, find the diamond and strike it (+10).
 **No hand-coded rules:** no A\* pathfinding, no pre-mapped terrain. Every agent learns from first-person camera frames and rewards. Two of the three ProcDungeon agents also get a small local map of nearby walls.
 
 <div align="center">
-<img src="assets/final/fig03_agents_compared.png" width="900" alt="Inputs and outputs of the four agents"/>
-<br/><sub><b>Figure 3.</b> Inputs and outputs of the four agents. The three ProcDungeon agents differ in almost every row, so we compare them as whole systems, not as a controlled ablation.</sub>
+<img src="assets/fig03_agents_compared.png" width="900" alt="Inputs and outputs of the four agents"/>
+<br/><sub><b>Figure 3.</b> Inputs and outputs of the four agents. The three ProcDungeon agents differ in almost every row, so we compare them as whole systems rather than as a controlled ablation.</sub>
 </div>
 
 ---
@@ -188,7 +188,7 @@ Explore a maze-like dungeon with monsters, find the diamond and strike it (+10).
 ### How the agent learns
 
 <div align="center">
-<img src="assets/final/fig04_speleo_learning_loop.jpg" width="760" alt="Speleo learning loop"/>
+<img src="assets/fig04_speleo_learning_loop.jpg" width="760" alt="Speleo learning loop"/>
 <br/><sub><b>Figure 4.</b> Each step, one 64×64 frame goes through the CNN. The actor LSTM keeps memory and picks an action; the critic LSTM estimates the value. RecurrentPPO updates everything (n_steps 512, batch 1024, 4 epochs, 8 caves in parallel).</sub>
 </div>
 
@@ -197,7 +197,7 @@ Explore a maze-like dungeon with monsters, find the diamond and strike it (+10).
 Craftium's default reward is the agent's negative height, so once below y = 0 it kept collecting reward by **standing still**. We replaced it with a progress reward: **+5 per block below the deepest point so far**, and **−0.02 per step**. One block of new depth pays for 250 steps of searching.
 
 <div align="center">
-<img src="assets/final/fig05_speleo_reward.jpg" width="760" alt="Speleo reward shaping"/>
+<img src="assets/fig05_speleo_reward.jpg" width="760" alt="Speleo reward shaping"/>
 </div>
 
 ### Six training runs
@@ -214,11 +214,11 @@ Craftium's default reward is the agent's negative height, so once below y = 0 it
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="assets/final/fig06_torch_bug.png" width="420" alt="How the torch bug changed the view"/>
+<img src="assets/fig06_torch_bug.png" width="420" alt="How the torch bug changed the view"/>
 <br/><sub><b>Figure 6.</b> The bright-torch bug (v1–v3) marked the path with glowing cubes. After the fix, each torch covers only 2–4 pixels.</sub>
 </td>
 <td width="50%" align="center">
-<img src="assets/final/fig07_speleo_runs.png" width="420" alt="Training success by run"/>
+<img src="assets/fig07_speleo_runs.png" width="420" alt="Training success by run"/>
 <br/><sub><b>Figure 7.</b> Training success by run. v3's score came from the bug; v6 is the first run to succeed in the intended dim caves.</sub>
 </td>
 </tr>
@@ -227,11 +227,11 @@ Craftium's default reward is the agent's negative height, so once below y = 0 it
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="assets/final/fig08_tensorboard_v5_v6_depth.png" width="420" alt="TensorBoard depth and success, v5 vs v6"/>
+<img src="assets/fig08_tensorboard_v5_v6_depth.png" width="420" alt="TensorBoard depth and success, v5 vs v6"/>
 <br/><sub><b>Figure 8.</b> v5 (green) never got below about −15 and stayed near 0% success. v6 (orange) reached about −43 and ~90% success within 250k steps.</sub>
 </td>
 <td width="50%" align="center">
-<img src="assets/final/fig09_tensorboard_v5_v6_reward.png" width="420" alt="TensorBoard episode length and reward, v5 vs v6"/>
+<img src="assets/fig09_tensorboard_v5_v6_reward.png" width="420" alt="TensorBoard episode length and reward, v5 vs v6"/>
 <br/><sub><b>Figure 9.</b> v6's reward levels off near 175, matching an agent that reaches nearly the full ~45-block depth (45 × 5 − 50 ≈ 175).</sub>
 </td>
 </tr>
@@ -281,7 +281,7 @@ The diamond is on average **63 blocks** away along the shortest walkable path (u
 - A long curriculum, then an LSTM agent trained to **imitate the best plain model** (95% agreement) before recurrent PPO. 5.4M plain + 1.2M recurrent steps.
 
 <div align="center">
-<img src="assets/final/fig10_pure_ppo_curriculum.png" width="860" alt="Pure PPO held-out success along its curriculum"/>
+<img src="assets/fig10_pure_ppo_curriculum.png" width="860" alt="Pure PPO held-out success along its curriculum"/>
 <br/><sub><b>Figure 10.</b> Held-out success along the curriculum. The drop after monsters are introduced is larger than any difference among the later models.</sub>
 </div>
 
@@ -305,7 +305,7 @@ The diamond is on average **63 blocks** away along the shortest walkable path (u
 | Every step | −0.0005 |
 
 <div align="center">
-<img src="assets/final/fig11_v15_2_training.png" width="860" alt="v15.2 training"/>
+<img src="assets/fig11_v15_2_training.png" width="860" alt="v15.2 training"/>
 <br/><sub><b>Figure 11.</b> Success on replayed maps doubles while fresh-map success stays at 20–30%: PLR did not add a noticeable benefit.</sub>
 </div>
 
@@ -335,7 +335,7 @@ During training, v17.3's failures were almost all timeouts where it **stood next
 | **Diamond unloading** | Over ~32 blocks away, the game unloads the diamond and rebuilds it as a plain item: a punch gives no reward and doesn't end the episode | All agents | Restore the hit box and reward whenever it is rebuilt |
 
 <div align="center">
-<img src="assets/final/fig12_bug_fix_effect.png" width="860" alt="Effect of the diamond-unloading fix"/>
+<img src="assets/fig12_bug_fix_effect.png" width="860" alt="Effect of the diamond-unloading fix"/>
 <br/><sub><b>Figure 12.</b> Same trained models, same 50 maps. a) Both v17.3 models go from 60–64% to <b>96%</b> without retraining. b) The gain is largest on the 14 maps where the diamond starts outside the loaded range (5 / 14 → 14 / 14).</sub>
 </div>
 
@@ -346,12 +346,12 @@ During training, v17.3's failures were almost all timeouts where it **stood next
 ## 🧠 What the Final Agent Learned
 
 <div align="center">
-<img src="assets/final/fig13_critic_value.png" width="640" alt="Critic value estimates per checkpoint"/>
-<br/><sub><b>Figure 13.</b> Critic value estimates for the same ~2,900 states, scored by every checkpoint. After the move to 8 rooms, the spawn's value rises from about 2.6 to 3.9 and won-episode states from 1.6 to 2.4, while lost-episode states fall from 0.6 to 0.4.</sub>
+<img src="assets/fig13_critic_value.png" width="640" alt="Critic value estimates per checkpoint"/>
+<br/><sub><b>Figure 13.</b> Critic value estimates for the same ~2,900 states, scored by every checkpoint. After the move to 8 rooms, the spawn's value rises from about 2.6 to 3.9, and won-episode states from 1.6 to 2.4, while lost-episode states fall from 0.6 to 0.4.</sub>
 </div>
 
 <div align="center">
-<img src="assets/final/fig14_v17_3_wins.png" width="860" alt="Top-down paths of two v17.3 wins"/>
+<img src="assets/fig14_v17_3_wins.png" width="860" alt="Top-down paths of two v17.3 wins"/>
 <br/><sub><b>Figure 14.</b> Top-down paths of two wins (dark = early, yellow = late). Below each map: the critic's value (purple) and the walking distance to the diamond (grey). V jumps to 8–10 in the last 10–20 steps, when the diamond comes into view.</sub>
 </div>
 
@@ -359,10 +359,10 @@ During training, v17.3's failures were almost all timeouts where it **stood next
 <summary><b>More paths: timeouts and training-range maps</b> (click to expand)</summary>
 
 <div align="center">
-<img src="assets/final/fig15_v17_3_timeouts.png" width="860" alt="Two v17.3 timeouts"/>
-<br/><sub><b>Figure 15.</b> Two timeouts recorded <i>before</i> the unloading fix: the agent reaches the diamond (grey line near 0) but the diamond had been rebuilt as a plain item that a punch could not collect.</sub>
+<img src="assets/fig15_v17_3_timeouts.png" width="860" alt="Two v17.3 timeouts"/>
+<br/><sub><b>Figure 15.</b> Two timeouts recorded <i>before</i> the unloading fix: the agent reaches the diamond (grey line near 0), but the diamond had been rebuilt as a plain item that a punch could not collect.</sub>
 <br/><br/>
-<img src="assets/final/fig16_v17_3_more_wins.png" width="860" alt="More v17.3 wins"/>
+<img src="assets/fig16_v17_3_more_wins.png" width="860" alt="More v17.3 wins"/>
 <br/><sub><b>Figure 16.</b> a) A win on a training-range map. b) A win on the easy 3-room stage.</sub>
 </div>
 
@@ -373,7 +373,7 @@ During training, v17.3's failures were almost all timeouts where it **stood next
 <table>
 <tr>
 <td width="45%" align="center">
-<img src="assets/final/fig19_map25.png" width="340" alt="Evaluation map 25"/>
+<img src="assets/fig19_map25.png" width="340" alt="Evaluation map 25"/>
 <br/><sub><b>Figure 19.</b> Map 25: the diamond is only 26 blocks away, down one branch of a four-way junction; the other three branches hold most of the floor and all three monsters.</sub>
 </td>
 <td width="55%" valign="top">
@@ -387,13 +387,13 @@ During training, v17.3's failures were almost all timeouts where it **stood next
 </table>
 
 <div align="center">
-<img src="assets/final/fig18_v15_2_by_distance.png" width="860" alt="v15.2 success by distance to the diamond"/>
+<img src="assets/fig18_v15_2_by_distance.png" width="860" alt="v15.2 success by distance to the diamond"/>
 <br/><sub><b>Figure 18.</b> For v15.2, path length is what makes a map hard: training success falls from 44% within 40 blocks to 0% beyond 100.</sub>
 </div>
 
 ### Harder dungeons it never trained on
 
-After the bug fixes, v17.3 wins almost every benchmark map, so we spread the rooms further apart (dispersion 0.4 → 3.0) and tested **12 to 20 rooms**, 50 new maps each, with up to 6 monsters.
+After the bug fixes, v17.3 wins almost every benchmark map, so we spread the rooms farther apart (dispersion 0.4 → 3.0) and tested **12 to 20 rooms**(50 new maps each), with up to 6 monsters.
 
 | Dungeon | Median path (cells) | Step limit | Won / died / timed out | Median steps to win |
 |:--|:--:|:--:|:--:|:--:|
@@ -403,7 +403,7 @@ After the bug fixes, v17.3 wins almost every benchmark map, so we spread the roo
 | 20 rooms | 239 | 11,500 | **15** / 12 / 23 | 1,664 |
 
 <div align="center">
-<img src="assets/final/fig20_bigger_dungeons.png" width="860" alt="v17.3 on larger unseen dungeons"/>
+<img src="assets/fig20_bigger_dungeons.png" width="860" alt="v17.3 on larger unseen dungeons"/>
 <br/><sub><b>Figure 20.</b> a) Outcomes per configuration. b) Success by path length over all 250 maps: 96% under 60 cells, about a third beyond 240.</sub>
 </div>
 
@@ -433,7 +433,7 @@ Before the three final approaches, we tried RecurrentPPO with hand-made reward s
 <a id="conclusion"></a>
 ## ✅ Conclusion
 
-- 🔦 **Speleo:** a progress reward, more exploration and longer-held actions took the agent from 0% to **83%** on unseen caves, above our 80% goal.
+- 🔦 **Speleo:** a progress reward, more exploration, and longer-held actions took the agent from 0% to **83%** on unseen caves, above our 80% goal.
 - 💎 **ProcDungeon:** the final agent **v17.3 wins 96%** of the 50 held-out maps, with **no reward for getting closer to the diamond and no memory**, once two game bugs were fixed. Pure PPO reached 66% and the dense-reward agent 46%, both measured with the bugs present. Every agent beat our 30% goal.
 - 🧭 v17.3 still wins 30–56% of much larger dungeons (12–20 rooms) with no retraining.
 
