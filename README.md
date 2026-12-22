@@ -442,9 +442,11 @@ Before the three final approaches, we tried RecurrentPPO with hand-made reward s
 **Next steps:** re-test the pure PPO and dense-reward agents on the fixed game, and give v17.3 a larger map memory for 12+ room dungeons.
 
 ---
-<div align="center">
+
 ## Infographic 
 
+<div align="center">
+ 
 <img src="assets/Autonomous_Voxel_Exploration_Infographic.png" width="860" alt="Autonomous_Voxel_Exploration_Infographic"/>
 </div>
 ---
