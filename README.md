@@ -15,7 +15,7 @@
 
 <img src="assets/cover_final.jpg" width="760" alt="Autonomous Cave and Dungeon Exploration in a Voxel World"/>
 
-**Sebastian M  · Bob G · Piyaporn ** <br/>
+**Sebastian M  · Bob G · Piyaporn** <br/>
 Principles of AI (16:198:530:01) · Instructor: Bernhard Firner · Rutgers University · Fall 2026
 
 📄 [**Final report (PDF)**](docs/CS530_Final_Report.pdf) · 🖥️ [**Final presentation**](https://docs.google.com/presentation/d/1YosAbDpkFmYinlUO3GTw_4A7SFv17LHZ/edit?usp=sharing&ouid=108829890248919116720&rtpof=true&sd=true)
