@@ -13,7 +13,7 @@
 ![Speleo](https://img.shields.io/badge/Speleo--v0-solved%20✓%2083%25-2ea44f)
 ![Dungeons](https://img.shields.io/badge/ProcDungeons--v0-solved%20✓%2096%25-2ea44f)
 
-<img src="assets/final/cover_final.jpg" width="760" alt="Autonomous Cave and Dungeon Exploration in a Voxel World"/>
+<img src="assets/cover_final.jpg" width="760" alt="Autonomous Cave and Dungeon Exploration in a Voxel World"/>
 
 **Sebastian M · Piyaporn P · Bob G**<br/>
 Principles of AI (16:198:530:01) · Instructor: Bernhard Firner · Rutgers University · Fall 2026
